@@ -26,3 +26,4 @@ onlyBuiltDependencies:
   - onnxruntime-node
   - protobufjs
   - sharp
+trustLockfile: true
